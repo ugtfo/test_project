@@ -1,0 +1,10 @@
+C:/Users/Есения/Desktop/Магистратура/work/hatch_generator/out/build/x64-Debug/CMakeFiles/hatch_generator.dir
+C:/Users/Есения/Desktop/Магистратура/work/hatch_generator/out/build/x64-Debug/CMakeFiles/test_hatch.dir
+C:/Users/Есения/Desktop/Магистратура/work/hatch_generator/out/build/x64-Debug/CMakeFiles/debug_hatch.dir
+C:/Users/Есения/Desktop/Магистратура/work/hatch_generator/out/build/x64-Debug/CMakeFiles/build_all.dir
+C:/Users/Есения/Desktop/Магистратура/work/hatch_generator/out/build/x64-Debug/CMakeFiles/run_tests.dir
+C:/Users/Есения/Desktop/Магистратура/work/hatch_generator/out/build/x64-Debug/CMakeFiles/package.dir
+C:/Users/Есения/Desktop/Магистратура/work/hatch_generator/out/build/x64-Debug/CMakeFiles/package_source.dir
+C:/Users/Есения/Desktop/Магистратура/work/hatch_generator/out/build/x64-Debug/CMakeFiles/test.dir
+C:/Users/Есения/Desktop/Магистратура/work/hatch_generator/out/build/x64-Debug/CMakeFiles/edit_cache.dir
+C:/Users/Есения/Desktop/Магистратура/work/hatch_generator/out/build/x64-Debug/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,8 @@
+/mnt/c/users/Есения/Desktop/Магистратура/work/hatch_generator/build/CMakeFiles/rebuild_cache.dir
+/mnt/c/users/Есения/Desktop/Магистратура/work/hatch_generator/build/CMakeFiles/run_tests.dir
+/mnt/c/users/Есения/Desktop/Магистратура/work/hatch_generator/build/CMakeFiles/build_all.dir
+/mnt/c/users/Есения/Desktop/Магистратура/work/hatch_generator/build/CMakeFiles/debug_hatch.dir
+/mnt/c/users/Есения/Desktop/Магистратура/work/hatch_generator/build/CMakeFiles/edit_cache.dir
+/mnt/c/users/Есения/Desktop/Магистратура/work/hatch_generator/build/CMakeFiles/test.dir
+/mnt/c/users/Есения/Desktop/Магистратура/work/hatch_generator/build/CMakeFiles/test_hatch.dir
+/mnt/c/users/Есения/Desktop/Магистратура/work/hatch_generator/build/CMakeFiles/hatch_generator.dir

@@ -1,0 +1,96 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "hatch_generator",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "build_all::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-build_all-Debug-0ba72e0bc1b15c66717d.json",
+					"name" : "build_all",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "debug_hatch::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-debug_hatch-Debug-0bd0ea991a50ded46868.json",
+					"name" : "debug_hatch",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "hatch_generator::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-hatch_generator-Debug-01c9e60d595eb89b2916.json",
+					"name" : "hatch_generator",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "run_tests::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-run_tests-Debug-981f58c49d1658972bf0.json",
+					"name" : "run_tests",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "test_hatch::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-test_hatch-Debug-56aa8d0c821a126f6d55.json",
+					"name" : "test_hatch",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/\u0415\u0441\u0435\u043d\u0438\u044f/Desktop/\u041c\u0430\u0433\u0438\u0441\u0442\u0440\u0430\u0442\u0443\u0440\u0430/work/hatch_generator/out/build/x64-Debug",
+		"source" : "C:/Users/\u0415\u0441\u0435\u043d\u0438\u044f/Desktop/\u041c\u0430\u0433\u0438\u0441\u0442\u0440\u0430\u0442\u0443\u0440\u0430/work/hatch_generator"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 4
+	}
+}

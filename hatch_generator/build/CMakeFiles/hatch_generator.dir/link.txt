@@ -1,0 +1,1 @@
+/usr/bin/c++   -Wall -Wextra -Wpedantic -O2   CMakeFiles/hatch_generator.dir/src/HatchGenerator.cpp.o CMakeFiles/hatch_generator.dir/src/main.cpp.o  -o hatch_generator 

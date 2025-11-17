@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="14" height="14" viewBox="-2 -2 14 14" xmlns="http://www.w3.org/2000/svg">
+  <rect x="-2" y="-2" width="14" height="14" fill="white"/>
+  <polygon points="0,0 10,0 10,10 0,10 " fill="none" stroke="blue" stroke-width="0.2"/>
+  <line x1="8.58579" y1="0" x2="10" y2="1.41421" stroke="red" stroke-width="0.1"/>
+  <line x1="7.17157" y1="0" x2="10" y2="2.82843" stroke="red" stroke-width="0.1"/>
+  <line x1="5.75736" y1="0" x2="10" y2="4.24264" stroke="red" stroke-width="0.1"/>
+  <line x1="4.34315" y1="0" x2="10" y2="5.65685" stroke="red" stroke-width="0.1"/>
+  <line x1="2.92893" y1="0" x2="10" y2="7.07107" stroke="red" stroke-width="0.1"/>
+  <line x1="1.51472" y1="0" x2="10" y2="8.48528" stroke="red" stroke-width="0.1"/>
+  <line x1="0.100505" y1="0" x2="10" y2="9.89949" stroke="red" stroke-width="0.1"/>
+  <line x1="8.68629" y1="10" x2="0" y2="1.31371" stroke="red" stroke-width="0.1"/>
+  <line x1="7.27208" y1="10" x2="0" y2="2.72792" stroke="red" stroke-width="0.1"/>
+  <line x1="5.85786" y1="10" x2="0" y2="4.14214" stroke="red" stroke-width="0.1"/>
+  <line x1="4.44365" y1="10" x2="3.55271e-15" y2="5.55635" stroke="red" stroke-width="0.1"/>
+  <line x1="3.02944" y1="10" x2="0" y2="6.97056" stroke="red" stroke-width="0.1"/>
+  <line x1="1.61522" y1="10" x2="0" y2="8.38478" stroke="red" stroke-width="0.1"/>
+  <line x1="0.20101" y1="10" x2="0" y2="9.79899" stroke="red" stroke-width="0.1"/>
+</svg>

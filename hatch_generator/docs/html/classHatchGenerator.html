@@ -1,0 +1,433 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=9"/>
+<meta name="generator" content="Doxygen 1.8.17"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Hatch Generator: Класс HatchGenerator</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr style="height: 56px;">
+  <td id="projectalign" style="padding-left: 0.5em;">
+   <div id="projectname">Hatch Generator
+   </div>
+   <div id="projectbrief">SLM 3D Printing Hatch Generator</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.8.17 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:cf05388f2679ee054f2beb29a391d25f4e673ac3&amp;dn=gpl-2.0.txt GPL-v2 */
+var searchBox = new SearchBox("searchBox", "search",false,'Поиск');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:cf05388f2679ee054f2beb29a391d25f4e673ac3&amp;dn=gpl-2.0.txt GPL-v2 */
+$(function() {
+  initMenu('',true,false,'search.php','Поиск');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */</script>
+<div id="main-nav"></div>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<iframe src="javascript:void(0)" frameborder="0" 
+        name="MSearchResults" id="MSearchResults">
+</iframe>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-static-methods">Открытые статические члены</a> &#124;
+<a href="#pri-static-methods">Закрытые статические члены</a> &#124;
+<a href="classHatchGenerator-members.html">Полный список членов класса</a>  </div>
+  <div class="headertitle">
+<div class="title">Класс HatchGenerator</div>  </div>
+</div><!--header-->
+<div class="contents">
+
+<p>A class for generating shading inside rectangular contours.  
+ <a href="classHatchGenerator.html#details">Подробнее...</a></p>
+
+<p><code>#include &lt;<a class="el" href="HatchGenerator_8h_source.html">HatchGenerator.h</a>&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-static-methods"></a>
+Открытые статические члены</h2></td></tr>
+<tr class="memitem:a5e2b890f2faecd56cdf4e05f8a5be6f4"><td class="memItemLeft" align="right" valign="top">static std::vector&lt; <a class="el" href="structLine2D.html">Line2D</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classHatchGenerator.html#a5e2b890f2faecd56cdf4e05f8a5be6f4">generateHatch</a> (const std::vector&lt; <a class="el" href="structPoint2D.html">Point2D</a> &gt; &amp;contour, double angle, double step)</td></tr>
+<tr class="memdesc:a5e2b890f2faecd56cdf4e05f8a5be6f4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generates hatching lines inside a rectangular outline.  <a href="classHatchGenerator.html#a5e2b890f2faecd56cdf4e05f8a5be6f4">Подробнее...</a><br /></td></tr>
+<tr class="separator:a5e2b890f2faecd56cdf4e05f8a5be6f4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab79b5418cfb34abc00229f00eee5378d"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classHatchGenerator.html#ab79b5418cfb34abc00229f00eee5378d">validateContour</a> (const std::vector&lt; <a class="el" href="structPoint2D.html">Point2D</a> &gt; &amp;contour)</td></tr>
+<tr class="memdesc:ab79b5418cfb34abc00229f00eee5378d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks whether the outline is a rectangle.  <a href="classHatchGenerator.html#ab79b5418cfb34abc00229f00eee5378d">Подробнее...</a><br /></td></tr>
+<tr class="separator:ab79b5418cfb34abc00229f00eee5378d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab1f60f39927330b82d0b5e5106bddbb4"><td class="memItemLeft" align="right" valign="top">static std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classHatchGenerator.html#ab1f60f39927330b82d0b5e5106bddbb4">generateSVG</a> (const std::vector&lt; <a class="el" href="structPoint2D.html">Point2D</a> &gt; &amp;contour, const std::vector&lt; <a class="el" href="structLine2D.html">Line2D</a> &gt; &amp;hatches, const std::string &amp;filename=&quot;&quot;)</td></tr>
+<tr class="memdesc:ab1f60f39927330b82d0b5e5106bddbb4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generates an SVG representation of the result.  <a href="classHatchGenerator.html#ab1f60f39927330b82d0b5e5106bddbb4">Подробнее...</a><br /></td></tr>
+<tr class="separator:ab1f60f39927330b82d0b5e5106bddbb4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0fcceefe71b202a2c94246f10397ee20"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classHatchGenerator.html#a0fcceefe71b202a2c94246f10397ee20">calculateBoundingBox</a> (const std::vector&lt; <a class="el" href="structPoint2D.html">Point2D</a> &gt; &amp;contour, <a class="el" href="structPoint2D.html">Point2D</a> &amp;minPt, <a class="el" href="structPoint2D.html">Point2D</a> &amp;maxPt)</td></tr>
+<tr class="memdesc:a0fcceefe71b202a2c94246f10397ee20"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the bounding box for the contour.  <a href="classHatchGenerator.html#a0fcceefe71b202a2c94246f10397ee20">Подробнее...</a><br /></td></tr>
+<tr class="separator:a0fcceefe71b202a2c94246f10397ee20"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pri-static-methods"></a>
+Закрытые статические члены</h2></td></tr>
+<tr class="memitem:ada4cbadaebc7e5a28f0622c8bd7421d0"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="structPoint2D.html">Point2D</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classHatchGenerator.html#ada4cbadaebc7e5a28f0622c8bd7421d0">rotatePoint</a> (const <a class="el" href="structPoint2D.html">Point2D</a> &amp;point, double angle, const <a class="el" href="structPoint2D.html">Point2D</a> &amp;center)</td></tr>
+<tr class="memdesc:ada4cbadaebc7e5a28f0622c8bd7421d0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Rotates a point around its center by a specified angle.  <a href="classHatchGenerator.html#ada4cbadaebc7e5a28f0622c8bd7421d0">Подробнее...</a><br /></td></tr>
+<tr class="separator:ada4cbadaebc7e5a28f0622c8bd7421d0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acc65e922d78f3727447a414adbaede19"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classHatchGenerator.html#acc65e922d78f3727447a414adbaede19">findLineBBoxIntersection</a> (const <a class="el" href="structPoint2D.html">Point2D</a> &amp;linePoint, double angle, const <a class="el" href="structPoint2D.html">Point2D</a> &amp;bboxMin, const <a class="el" href="structPoint2D.html">Point2D</a> &amp;bboxMax, <a class="el" href="structPoint2D.html">Point2D</a> &amp;start, <a class="el" href="structPoint2D.html">Point2D</a> &amp;end)</td></tr>
+<tr class="memdesc:acc65e922d78f3727447a414adbaede19"><td class="mdescLeft">&#160;</td><td class="mdescRight">Finds the intersection of two segments.  <a href="classHatchGenerator.html#acc65e922d78f3727447a414adbaede19">Подробнее...</a><br /></td></tr>
+<tr class="separator:acc65e922d78f3727447a414adbaede19"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>A class for generating shading inside rectangular contours. </p>
+<p>This class implements algorithms for generating hatching lines at a specified angle. </p>
+</div><h2 class="groupheader">Методы</h2>
+<a id="a0fcceefe71b202a2c94246f10397ee20"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0fcceefe71b202a2c94246f10397ee20">&#9670;&nbsp;</a></span>calculateBoundingBox()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void HatchGenerator::calculateBoundingBox </td>
+          <td>(</td>
+          <td class="paramtype">const std::vector&lt; <a class="el" href="structPoint2D.html">Point2D</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>contour</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structPoint2D.html">Point2D</a> &amp;&#160;</td>
+          <td class="paramname"><em>minPt</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structPoint2D.html">Point2D</a> &amp;&#160;</td>
+          <td class="paramname"><em>maxPt</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Calculates the bounding box for the contour. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">contour</td><td>The entrance contour </td></tr>
+    <tr><td class="paramname">minPt[out]</td><td>Lower left point bounding box </td></tr>
+    <tr><td class="paramname">maxPt[out]</td><td>Upper right point bounding box </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="acc65e922d78f3727447a414adbaede19"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acc65e922d78f3727447a414adbaede19">&#9670;&nbsp;</a></span>findLineBBoxIntersection()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static bool HatchGenerator::findLineBBoxIntersection </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structPoint2D.html">Point2D</a> &amp;&#160;</td>
+          <td class="paramname"><em>linePoint</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double&#160;</td>
+          <td class="paramname"><em>angle</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structPoint2D.html">Point2D</a> &amp;&#160;</td>
+          <td class="paramname"><em>bboxMin</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structPoint2D.html">Point2D</a> &amp;&#160;</td>
+          <td class="paramname"><em>bboxMax</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structPoint2D.html">Point2D</a> &amp;&#160;</td>
+          <td class="paramname"><em>start</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structPoint2D.html">Point2D</a> &amp;&#160;</td>
+          <td class="paramname"><em>end</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Finds the intersection of two segments. </p>
+<p>Uses an algorithm based on parametric equations to find points where two segments intersect.</p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">p1</td><td>The beginning of the first segment </td></tr>
+    <tr><td class="paramname">p2</td><td>End of the first segment </td></tr>
+    <tr><td class="paramname">p3</td><td>The beginning of the second segment </td></tr>
+    <tr><td class="paramname">p4</td><td>End of the second segment </td></tr>
+    <tr><td class="paramname">result[out]</td><td>Intersection point (if found) </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>true if the segments intersect, otherwise false </dd></dl>
+
+</div>
+</div>
+<a id="a5e2b890f2faecd56cdf4e05f8a5be6f4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5e2b890f2faecd56cdf4e05f8a5be6f4">&#9670;&nbsp;</a></span>generateHatch()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt; <a class="el" href="structLine2D.html">Line2D</a> &gt; HatchGenerator::generateHatch </td>
+          <td>(</td>
+          <td class="paramtype">const std::vector&lt; <a class="el" href="structPoint2D.html">Point2D</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>contour</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double&#160;</td>
+          <td class="paramname"><em>angle</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double&#160;</td>
+          <td class="paramname"><em>step</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Generates hatching lines inside a rectangular outline. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">contour</td><td>Rectangle outline (4 points) </td></tr>
+    <tr><td class="paramname">angle</td><td>The angle of shading in degrees (0-180) </td></tr>
+    <tr><td class="paramname">step</td><td>Step between the lines </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Vector of hatching lines </dd></dl>
+
+</div>
+</div>
+<a id="ab1f60f39927330b82d0b5e5106bddbb4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab1f60f39927330b82d0b5e5106bddbb4">&#9670;&nbsp;</a></span>generateSVG()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string HatchGenerator::generateSVG </td>
+          <td>(</td>
+          <td class="paramtype">const std::vector&lt; <a class="el" href="structPoint2D.html">Point2D</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>contour</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::vector&lt; <a class="el" href="structLine2D.html">Line2D</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>hatches</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;&#160;</td>
+          <td class="paramname"><em>filename</em> = <code>&quot;&quot;</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Generates an SVG representation of the result. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">contour</td><td>The original outline </td></tr>
+    <tr><td class="paramname">hatches</td><td>Generated hatching lines </td></tr>
+    <tr><td class="paramname">filename</td><td>File name to save (if empty, the file is not saved) </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>A string with SVG content </dd></dl>
+
+</div>
+</div>
+<a id="ada4cbadaebc7e5a28f0622c8bd7421d0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ada4cbadaebc7e5a28f0622c8bd7421d0">&#9670;&nbsp;</a></span>rotatePoint()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structPoint2D.html">Point2D</a> HatchGenerator::rotatePoint </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structPoint2D.html">Point2D</a> &amp;&#160;</td>
+          <td class="paramname"><em>point</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double&#160;</td>
+          <td class="paramname"><em>angle</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structPoint2D.html">Point2D</a> &amp;&#160;</td>
+          <td class="paramname"><em>center</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Rotates a point around its center by a specified angle. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">point</td><td>Starting point </td></tr>
+    <tr><td class="paramname">angle</td><td>Angle of rotation in degrees </td></tr>
+    <tr><td class="paramname">center</td><td>Center of rotation </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>The rotated point </dd></dl>
+
+</div>
+</div>
+<a id="ab79b5418cfb34abc00229f00eee5378d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab79b5418cfb34abc00229f00eee5378d">&#9670;&nbsp;</a></span>validateContour()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool HatchGenerator::validateContour </td>
+          <td>(</td>
+          <td class="paramtype">const std::vector&lt; <a class="el" href="structPoint2D.html">Point2D</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>contour</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Checks whether the outline is a rectangle. </p>
+
+</div>
+</div>
+<hr/>Объявления и описания членов классов находятся в файлах:<ul>
+<li>include/<a class="el" href="HatchGenerator_8h_source.html">HatchGenerator.h</a></li>
+<li>src/<a class="el" href="HatchGenerator_01_072_08_8cpp.html">HatchGenerator (2).cpp</a></li>
+<li>src/<a class="el" href="HatchGenerator_8cpp.html">HatchGenerator.cpp</a></li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой &#160;<a href="http://www.doxygen.org/index.html">
+<img class="footer" src="doxygen.png" alt="doxygen"/>
+</a> 1.8.17
+</small></address>
+</body>
+</html>

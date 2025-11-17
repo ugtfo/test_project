@@ -1,0 +1,147 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=9"/>
+<meta name="generator" content="Doxygen 1.8.17"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Hatch Generator: Исходный файл include/HatchGenerator.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr style="height: 56px;">
+  <td id="projectalign" style="padding-left: 0.5em;">
+   <div id="projectname">Hatch Generator
+   </div>
+   <div id="projectbrief">SLM 3D Printing Hatch Generator</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.8.17 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:cf05388f2679ee054f2beb29a391d25f4e673ac3&amp;dn=gpl-2.0.txt GPL-v2 */
+var searchBox = new SearchBox("searchBox", "search",false,'Поиск');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:cf05388f2679ee054f2beb29a391d25f4e673ac3&amp;dn=gpl-2.0.txt GPL-v2 */
+$(function() {
+  initMenu('',true,false,'search.php','Поиск');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */</script>
+<div id="main-nav"></div>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<iframe src="javascript:void(0)" frameborder="0" 
+        name="MSearchResults" id="MSearchResults">
+</iframe>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a class="el" href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div class="header">
+  <div class="headertitle">
+<div class="title">HatchGenerator.h</div>  </div>
+</div><!--header-->
+<div class="contents">
+<a href="HatchGenerator_8h.html">См. документацию.</a><div class="fragment"><div class="line"><a name="l00001"></a><span class="lineno">    1</span>&#160;<span class="preprocessor">#pragma once</span></div>
+<div class="line"><a name="l00002"></a><span class="lineno">    2</span>&#160; </div>
+<div class="line"><a name="l00003"></a><span class="lineno">    3</span>&#160;<span class="preprocessor">#include &lt;vector&gt;</span></div>
+<div class="line"><a name="l00004"></a><span class="lineno">    4</span>&#160;<span class="preprocessor">#include &lt;cmath&gt;</span></div>
+<div class="line"><a name="l00005"></a><span class="lineno">    5</span>&#160;<span class="preprocessor">#include &lt;string&gt;</span></div>
+<div class="line"><a name="l00006"></a><span class="lineno">    6</span>&#160;<span class="preprocessor">#include &lt;stdexcept&gt;</span></div>
+<div class="line"><a name="l00007"></a><span class="lineno">    7</span>&#160; </div>
+<div class="line"><a name="l00011"></a><span class="lineno"><a class="line" href="structPoint2D.html">   11</a></span>&#160;<span class="keyword">struct </span><a class="code" href="structPoint2D.html">Point2D</a> {</div>
+<div class="line"><a name="l00012"></a><span class="lineno"><a class="line" href="structPoint2D.html#a55747be726950fdcba27c1ad032bfdf1">   12</a></span>&#160;    <span class="keywordtype">double</span> <a class="code" href="structPoint2D.html#a42fcad8b63853b1136e6207ace6d555e">x</a>, <a class="code" href="structPoint2D.html#a55747be726950fdcba27c1ad032bfdf1">y</a>;</div>
+<div class="line"><a name="l00018"></a><span class="lineno"><a class="line" href="structPoint2D.html#ae1a075210013a604765e22f66192e454">   18</a></span>&#160;    <a class="code" href="structPoint2D.html#ae1a075210013a604765e22f66192e454">Point2D</a>(<span class="keywordtype">double</span> <a class="code" href="structPoint2D.html#a42fcad8b63853b1136e6207ace6d555e">x</a> = 0, <span class="keywordtype">double</span> <a class="code" href="structPoint2D.html#a55747be726950fdcba27c1ad032bfdf1">y</a> = 0) : <a class="code" href="structPoint2D.html#a42fcad8b63853b1136e6207ace6d555e">x</a>(<a class="code" href="structPoint2D.html#a42fcad8b63853b1136e6207ace6d555e">x</a>), <a class="code" href="structPoint2D.html#a55747be726950fdcba27c1ad032bfdf1">y</a>(<a class="code" href="structPoint2D.html#a55747be726950fdcba27c1ad032bfdf1">y</a>) {}</div>
+<div class="line"><a name="l00019"></a><span class="lineno">   19</span>&#160;};</div>
+<div class="line"><a name="l00020"></a><span class="lineno">   20</span>&#160; </div>
+<div class="line"><a name="l00024"></a><span class="lineno"><a class="line" href="structLine2D.html">   24</a></span>&#160;<span class="keyword">struct </span><a class="code" href="structLine2D.html">Line2D</a> {</div>
+<div class="line"><a name="l00025"></a><span class="lineno"><a class="line" href="structLine2D.html#adc2bfe54b76e5fc9e560925c8cc5ecaa">   25</a></span>&#160;    <a class="code" href="structPoint2D.html">Point2D</a> <a class="code" href="structLine2D.html#adc2bfe54b76e5fc9e560925c8cc5ecaa">start</a>, <a class="code" href="structLine2D.html#aa2016e68070121b9efdc637dbf359a50">end</a>;</div>
+<div class="line"><a name="l00031"></a><span class="lineno"><a class="line" href="structLine2D.html#a6d8a33d85248e2b8f7056a59b3c93ded">   31</a></span>&#160;    <a class="code" href="structLine2D.html#a6d8a33d85248e2b8f7056a59b3c93ded">Line2D</a>(<span class="keyword">const</span> <a class="code" href="structPoint2D.html">Point2D</a>&amp; s, <span class="keyword">const</span> <a class="code" href="structPoint2D.html">Point2D</a>&amp; e) : <a class="code" href="structLine2D.html#adc2bfe54b76e5fc9e560925c8cc5ecaa">start</a>(s), <a class="code" href="structLine2D.html#aa2016e68070121b9efdc637dbf359a50">end</a>(e) {}</div>
+<div class="line"><a name="l00032"></a><span class="lineno">   32</span>&#160;};</div>
+<div class="line"><a name="l00033"></a><span class="lineno">   33</span>&#160; </div>
+<div class="line"><a name="l00039"></a><span class="lineno"><a class="line" href="classHatchGenerator.html">   39</a></span>&#160;<span class="keyword">class </span><a class="code" href="classHatchGenerator.html">HatchGenerator</a> {</div>
+<div class="line"><a name="l00040"></a><span class="lineno">   40</span>&#160;<span class="keyword">public</span>:</div>
+<div class="line"><a name="l00048"></a><span class="lineno">   48</span>&#160;    <span class="keyword">static</span> std::vector&lt;Line2D&gt; <a class="code" href="classHatchGenerator.html#a5e2b890f2faecd56cdf4e05f8a5be6f4">generateHatch</a>(</div>
+<div class="line"><a name="l00049"></a><span class="lineno">   49</span>&#160;        <span class="keyword">const</span> std::vector&lt;Point2D&gt;&amp; contour,</div>
+<div class="line"><a name="l00050"></a><span class="lineno">   50</span>&#160;        <span class="keywordtype">double</span> angle,</div>
+<div class="line"><a name="l00051"></a><span class="lineno">   51</span>&#160;        <span class="keywordtype">double</span> step</div>
+<div class="line"><a name="l00052"></a><span class="lineno">   52</span>&#160;    );</div>
+<div class="line"><a name="l00053"></a><span class="lineno">   53</span>&#160; </div>
+<div class="line"><a name="l00057"></a><span class="lineno">   57</span>&#160;    <span class="keyword">static</span> <span class="keywordtype">bool</span> <a class="code" href="classHatchGenerator.html#ab79b5418cfb34abc00229f00eee5378d">validateContour</a>(<span class="keyword">const</span> std::vector&lt;Point2D&gt;&amp; contour);</div>
+<div class="line"><a name="l00058"></a><span class="lineno">   58</span>&#160; </div>
+<div class="line"><a name="l00066"></a><span class="lineno">   66</span>&#160;    <span class="keyword">static</span> std::string <a class="code" href="classHatchGenerator.html#ab1f60f39927330b82d0b5e5106bddbb4">generateSVG</a>(</div>
+<div class="line"><a name="l00067"></a><span class="lineno">   67</span>&#160;        <span class="keyword">const</span> std::vector&lt;Point2D&gt;&amp; contour,</div>
+<div class="line"><a name="l00068"></a><span class="lineno">   68</span>&#160;        <span class="keyword">const</span> std::vector&lt;Line2D&gt;&amp; hatches,</div>
+<div class="line"><a name="l00069"></a><span class="lineno">   69</span>&#160;        <span class="keyword">const</span> std::string&amp; filename = <span class="stringliteral">&quot;&quot;</span></div>
+<div class="line"><a name="l00070"></a><span class="lineno">   70</span>&#160;    );</div>
+<div class="line"><a name="l00071"></a><span class="lineno">   71</span>&#160; </div>
+<div class="line"><a name="l00078"></a><span class="lineno">   78</span>&#160;    <span class="keyword">static</span> <span class="keywordtype">void</span> <a class="code" href="classHatchGenerator.html#a0fcceefe71b202a2c94246f10397ee20">calculateBoundingBox</a>(</div>
+<div class="line"><a name="l00079"></a><span class="lineno">   79</span>&#160;        <span class="keyword">const</span> std::vector&lt;Point2D&gt;&amp; contour,</div>
+<div class="line"><a name="l00080"></a><span class="lineno">   80</span>&#160;        <a class="code" href="structPoint2D.html">Point2D</a>&amp; minPt,</div>
+<div class="line"><a name="l00081"></a><span class="lineno">   81</span>&#160;        <a class="code" href="structPoint2D.html">Point2D</a>&amp; maxPt</div>
+<div class="line"><a name="l00082"></a><span class="lineno">   82</span>&#160;    );</div>
+<div class="line"><a name="l00083"></a><span class="lineno">   83</span>&#160; </div>
+<div class="line"><a name="l00084"></a><span class="lineno">   84</span>&#160;<span class="keyword">private</span>:</div>
+<div class="line"><a name="l00092"></a><span class="lineno">   92</span>&#160;    <span class="keyword">static</span> <a class="code" href="structPoint2D.html">Point2D</a> <a class="code" href="classHatchGenerator.html#ada4cbadaebc7e5a28f0622c8bd7421d0">rotatePoint</a>(<span class="keyword">const</span> <a class="code" href="structPoint2D.html">Point2D</a>&amp; point, <span class="keywordtype">double</span> angle, <span class="keyword">const</span> <a class="code" href="structPoint2D.html">Point2D</a>&amp; center);</div>
+<div class="line"><a name="l00093"></a><span class="lineno">   93</span>&#160; </div>
+<div class="line"><a name="l00107"></a><span class="lineno">  107</span>&#160;    <span class="keyword">static</span> <span class="keywordtype">bool</span> <a class="code" href="classHatchGenerator.html#acc65e922d78f3727447a414adbaede19">findLineBBoxIntersection</a>(</div>
+<div class="line"><a name="l00108"></a><span class="lineno">  108</span>&#160;        <span class="keyword">const</span> <a class="code" href="structPoint2D.html">Point2D</a>&amp; linePoint,</div>
+<div class="line"><a name="l00109"></a><span class="lineno">  109</span>&#160;        <span class="keywordtype">double</span> angle,</div>
+<div class="line"><a name="l00110"></a><span class="lineno">  110</span>&#160;        <span class="keyword">const</span> <a class="code" href="structPoint2D.html">Point2D</a>&amp; bboxMin,</div>
+<div class="line"><a name="l00111"></a><span class="lineno">  111</span>&#160;        <span class="keyword">const</span> <a class="code" href="structPoint2D.html">Point2D</a>&amp; bboxMax,</div>
+<div class="line"><a name="l00112"></a><span class="lineno">  112</span>&#160;        <a class="code" href="structPoint2D.html">Point2D</a>&amp; start,</div>
+<div class="line"><a name="l00113"></a><span class="lineno">  113</span>&#160;        <a class="code" href="structPoint2D.html">Point2D</a>&amp; end</div>
+<div class="line"><a name="l00114"></a><span class="lineno">  114</span>&#160;    );</div>
+<div class="line"><a name="l00115"></a><span class="lineno">  115</span>&#160;};</div>
+</div><!-- fragment --></div><!-- contents -->
+<div class="ttc" id="aclassHatchGenerator_html_ada4cbadaebc7e5a28f0622c8bd7421d0"><div class="ttname"><a href="classHatchGenerator.html#ada4cbadaebc7e5a28f0622c8bd7421d0">HatchGenerator::rotatePoint</a></div><div class="ttdeci">static Point2D rotatePoint(const Point2D &amp;point, double angle, const Point2D &amp;center)</div><div class="ttdoc">Rotates a point around its center by a specified angle.</div><div class="ttdef"><b>Definition:</b> HatchGenerator (2).cpp:35</div></div>
+<div class="ttc" id="astructPoint2D_html_ae1a075210013a604765e22f66192e454"><div class="ttname"><a href="structPoint2D.html#ae1a075210013a604765e22f66192e454">Point2D::Point2D</a></div><div class="ttdeci">Point2D(double x=0, double y=0)</div><div class="ttdoc">The Point Constructor.</div><div class="ttdef"><b>Definition:</b> HatchGenerator.h:18</div></div>
+<div class="ttc" id="astructLine2D_html_aa2016e68070121b9efdc637dbf359a50"><div class="ttname"><a href="structLine2D.html#aa2016e68070121b9efdc637dbf359a50">Line2D::end</a></div><div class="ttdeci">Point2D end</div><div class="ttdef"><b>Definition:</b> HatchGenerator.h:25</div></div>
+<div class="ttc" id="astructPoint2D_html"><div class="ttname"><a href="structPoint2D.html">Point2D</a></div><div class="ttdoc">2D a point with x and y coordinates</div><div class="ttdef"><b>Definition:</b> HatchGenerator.h:11</div></div>
+<div class="ttc" id="aclassHatchGenerator_html_a0fcceefe71b202a2c94246f10397ee20"><div class="ttname"><a href="classHatchGenerator.html#a0fcceefe71b202a2c94246f10397ee20">HatchGenerator::calculateBoundingBox</a></div><div class="ttdeci">static void calculateBoundingBox(const std::vector&lt; Point2D &gt; &amp;contour, Point2D &amp;minPt, Point2D &amp;maxPt)</div><div class="ttdoc">Calculates the bounding box for the contour.</div><div class="ttdef"><b>Definition:</b> HatchGenerator (2).cpp:17</div></div>
+<div class="ttc" id="astructLine2D_html_adc2bfe54b76e5fc9e560925c8cc5ecaa"><div class="ttname"><a href="structLine2D.html#adc2bfe54b76e5fc9e560925c8cc5ecaa">Line2D::start</a></div><div class="ttdeci">Point2D start</div><div class="ttdef"><b>Definition:</b> HatchGenerator.h:25</div></div>
+<div class="ttc" id="aclassHatchGenerator_html_acc65e922d78f3727447a414adbaede19"><div class="ttname"><a href="classHatchGenerator.html#acc65e922d78f3727447a414adbaede19">HatchGenerator::findLineBBoxIntersection</a></div><div class="ttdeci">static bool findLineBBoxIntersection(const Point2D &amp;linePoint, double angle, const Point2D &amp;bboxMin, const Point2D &amp;bboxMax, Point2D &amp;start, Point2D &amp;end)</div><div class="ttdoc">Finds the intersection of two segments.</div></div>
+<div class="ttc" id="aclassHatchGenerator_html"><div class="ttname"><a href="classHatchGenerator.html">HatchGenerator</a></div><div class="ttdoc">A class for generating shading inside rectangular contours.</div><div class="ttdef"><b>Definition:</b> HatchGenerator.h:39</div></div>
+<div class="ttc" id="astructLine2D_html_a6d8a33d85248e2b8f7056a59b3c93ded"><div class="ttname"><a href="structLine2D.html#a6d8a33d85248e2b8f7056a59b3c93ded">Line2D::Line2D</a></div><div class="ttdeci">Line2D(const Point2D &amp;s, const Point2D &amp;e)</div><div class="ttdoc">Line Constructor.</div><div class="ttdef"><b>Definition:</b> HatchGenerator.h:31</div></div>
+<div class="ttc" id="aclassHatchGenerator_html_ab1f60f39927330b82d0b5e5106bddbb4"><div class="ttname"><a href="classHatchGenerator.html#ab1f60f39927330b82d0b5e5106bddbb4">HatchGenerator::generateSVG</a></div><div class="ttdeci">static std::string generateSVG(const std::vector&lt; Point2D &gt; &amp;contour, const std::vector&lt; Line2D &gt; &amp;hatches, const std::string &amp;filename=&quot;&quot;)</div><div class="ttdoc">Generates an SVG representation of the result.</div><div class="ttdef"><b>Definition:</b> HatchGenerator (2).cpp:233</div></div>
+<div class="ttc" id="astructPoint2D_html_a55747be726950fdcba27c1ad032bfdf1"><div class="ttname"><a href="structPoint2D.html#a55747be726950fdcba27c1ad032bfdf1">Point2D::y</a></div><div class="ttdeci">double y</div><div class="ttdef"><b>Definition:</b> HatchGenerator.h:12</div></div>
+<div class="ttc" id="aclassHatchGenerator_html_a5e2b890f2faecd56cdf4e05f8a5be6f4"><div class="ttname"><a href="classHatchGenerator.html#a5e2b890f2faecd56cdf4e05f8a5be6f4">HatchGenerator::generateHatch</a></div><div class="ttdeci">static std::vector&lt; Line2D &gt; generateHatch(const std::vector&lt; Point2D &gt; &amp;contour, double angle, double step)</div><div class="ttdoc">Generates hatching lines inside a rectangular outline.</div><div class="ttdef"><b>Definition:</b> HatchGenerator (2).cpp:73</div></div>
+<div class="ttc" id="aclassHatchGenerator_html_ab79b5418cfb34abc00229f00eee5378d"><div class="ttname"><a href="classHatchGenerator.html#ab79b5418cfb34abc00229f00eee5378d">HatchGenerator::validateContour</a></div><div class="ttdeci">static bool validateContour(const std::vector&lt; Point2D &gt; &amp;contour)</div><div class="ttdoc">Checks whether the outline is a rectangle.</div><div class="ttdef"><b>Definition:</b> HatchGenerator (2).cpp:13</div></div>
+<div class="ttc" id="astructPoint2D_html_a42fcad8b63853b1136e6207ace6d555e"><div class="ttname"><a href="structPoint2D.html#a42fcad8b63853b1136e6207ace6d555e">Point2D::x</a></div><div class="ttdeci">double x</div><div class="ttdef"><b>Definition:</b> HatchGenerator.h:12</div></div>
+<div class="ttc" id="astructLine2D_html"><div class="ttname"><a href="structLine2D.html">Line2D</a></div><div class="ttdoc">2D a line with start and end points</div><div class="ttdef"><b>Definition:</b> HatchGenerator.h:24</div></div>
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой &#160;<a href="http://www.doxygen.org/index.html">
+<img class="footer" src="doxygen.png" alt="doxygen"/>
+</a> 1.8.17
+</small></address>
+</body>
+</html>

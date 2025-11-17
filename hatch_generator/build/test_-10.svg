@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="14" height="14" viewBox="-2 -2 14 14" xmlns="http://www.w3.org/2000/svg">
+  <rect x="-2" y="-2" width="14" height="14" fill="white"/>
+  <polygon points="0,0 10,0 10,10 0,10 " fill="none" stroke="blue" stroke-width="0.2"/>
+  <line x1="10" y1="7.96915" x2="7.10543e-15" y2="9.73242" stroke="red" stroke-width="0.1"/>
+  <line x1="10" y1="6.95372" x2="0" y2="8.71699" stroke="red" stroke-width="0.1"/>
+  <line x1="10" y1="5.93829" x2="0" y2="7.70156" stroke="red" stroke-width="0.1"/>
+  <line x1="10" y1="4.92287" x2="0" y2="6.68614" stroke="red" stroke-width="0.1"/>
+  <line x1="10" y1="3.90744" x2="3.55271e-15" y2="5.67071" stroke="red" stroke-width="0.1"/>
+  <line x1="10" y1="2.89201" x2="-3.55271e-15" y2="4.65528" stroke="red" stroke-width="0.1"/>
+  <line x1="10" y1="1.87659" x2="-3.55271e-15" y2="3.63986" stroke="red" stroke-width="0.1"/>
+  <line x1="10" y1="0.86116" x2="0" y2="2.62443" stroke="red" stroke-width="0.1"/>
+</svg>
